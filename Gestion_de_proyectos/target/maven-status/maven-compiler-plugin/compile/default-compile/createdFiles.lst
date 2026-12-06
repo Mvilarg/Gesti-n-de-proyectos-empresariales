@@ -1,0 +1,12 @@
+com\mycompany\gestion_de_proyectos\controlador\ProyectoControlador.class
+com\mycompany\gestion_de_proyectos\dao\AsignacionDAO.class
+com\mycompany\gestion_de_proyectos\modelo\Proyecto.class
+com\mycompany\gestion_de_proyectos\controlador\EmpleadoControlador.class
+com\mycompany\gestion_de_proyectos\modelo\Empleado.class
+com\mycompany\gestion_de_proyectos\dao\ProyectoDAO.class
+com\mycompany\gestion_de_proyectos\controlador\AsignacionControlador.class
+com\mycompany\gestion_de_proyectos\config\Conexion.class
+com\mycompany\gestion_de_proyectos\Gestion_de_proyectos.class
+com\mycompany\gestion_de_proyectos\modelo\EmpleadoProyecto.class
+com\mycompany\gestion_de_proyectos\dao\EmpleadoDAO.class
+com\mycompany\gestion_de_proyectos\vista\Vista.class
